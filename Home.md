@@ -1,2 +1,2 @@
 ### 리팩토링 목표 아키텍처
-<img width="1392" alt="Untitled (1)" src="https://github.com/user-attachments/assets/7c75ff7a-b532-4842-bddd-958e1d392392" />
+![image](https://github.com/user-attachments/assets/ffc02347-20c7-4606-9775-17b12a7158c9)
