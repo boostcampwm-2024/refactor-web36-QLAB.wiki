@@ -6,3 +6,7 @@
 * [K8S](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/K8S)
 * [로드밸런싱](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1)
 * [Rate Limiter](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/Rate-Limiter)
+
+## 주차별 계획
+
+## 회고록
