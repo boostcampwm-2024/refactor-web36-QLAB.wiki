@@ -1,4 +1,3 @@
-## 👩‍💻 팀원 소개
 
 ## 🛠️프로젝트
 * [팀원 소개](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
