@@ -1,3 +1,5 @@
+## 👩‍💻 팀원 소개
+
 ## 🛠️프로젝트
 * [리팩토링](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/CS-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B3%84%ED%9A%8D)
 * [팀 빌딩](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%ED%8C%80-%EB%B9%8C%EB%94%A9)
