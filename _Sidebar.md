@@ -10,7 +10,7 @@
 * [Rate Limiter](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/Rate-Limiter)
 
 ## 🗓️주차별 계획
-* [1주차 계획]()
+* [1주차 계획](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D)
 * [2주차 계획]()
 
 ## 🧑‍🤝‍🧑 멘토링 일지
