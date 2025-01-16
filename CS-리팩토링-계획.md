@@ -1,6 +1,9 @@
 ### 리팩토링 목표 아키텍처
 ![image](https://github.com/user-attachments/assets/2689e5a6-7c55-46a5-a2b0-f8bdfa892e33)
 
+### 쿠버네티스 아키텍처
+![image](https://github.com/user-attachments/assets/e6106506-fa5e-44a0-972f-bed047966ac0)
+
 ## 팀 목표
 
 - 동시 사용자 수 100명 수준까지는 실패 없이 처리 가능하게 하기
