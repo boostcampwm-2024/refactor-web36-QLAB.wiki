@@ -1,6 +1,5 @@
 ### 리팩토링 목표 아키텍처
-![image](https://github.com/user-attachments/assets/4ed5312a-acbf-439a-9f56-888c9112cdb4)
-
+![image](https://github.com/user-attachments/assets/2689e5a6-7c55-46a5-a2b0-f8bdfa892e33)
 
 ## 팀 목표
 
