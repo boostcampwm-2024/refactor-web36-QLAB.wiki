@@ -4,16 +4,16 @@
 * [CS 리팩토링 목표 및 계획](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/CS-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B3%84%ED%9A%8D)
 * [팀 빌딩](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%ED%8C%80-%EB%B9%8C%EB%94%A9)
 
-##  💡 핵심경험
-
-* [유저 분산을 위한 로드밸런싱 도입기]()
-* [API 순차 처리 구현 방법]()
-
 ##  📔 주요기능 구현 방법
 
 * [사용자의 쿼리 실행환경은 어떻게 제공되나요?](https://github.com/boostcampwm-2024/refactor-web36-QLab/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98-%EC%BF%BC%EB%A6%AC-%EC%8B%A4%ED%96%89%ED%99%98%EA%B2%BD%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A0%9C%EA%B3%B5%EB%90%98%EB%82%98%EC%9A%94%3F)
 * [유저의 과도한 데이터삽입은 어떻게 제한시키나요?](https://github.com/boostcampwm-2024/refactor-web36-QLab/wiki/%EC%9C%A0%EC%A0%80%EC%9D%98-%EA%B3%BC%EB%8F%84%ED%9E%8C-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%82%BD%EC%9E%85%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%A0%9C%ED%95%9C%EC%8B%9C%ED%82%A4%EB%82%98%EC%9A%94%3F)
 * [대용량 랜덤 데이터는 어떤 방식으로 삽입되나요?](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%9E%9C%EB%8D%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%82%BD%EC%9E%85%EB%90%98%EB%82%98%EC%9A%94%3F)
+
+##  💡 핵심경험
+
+* [유저 분산을 위한 로드밸런싱 도입기]()
+* [API 순차 처리 구현 방법]()
 
 ## 📚 스터디
 * [K8S](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/K8S)
