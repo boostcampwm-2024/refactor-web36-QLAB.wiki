@@ -10,7 +10,7 @@
 * [대용량 랜덤 데이터는 어떤 방식으로 삽입되나요?](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%9E%9C%EB%8D%A4-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%82%BD%EC%9E%85%EB%90%98%EB%82%98%EC%9A%94%3F)
 ---
 ###  💡 핵심경험
-* [유저 분산을 위한 로드밸런싱 도입기]()
+* [유저 분산을 위한 로드밸런서 도입기](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EC%9C%A0%EC%A0%80-%EB%B6%84%EC%82%B0%EC%9D%84-%EC%9C%84%ED%95%9C-%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%84%9C-%EB%8F%84%EC%9E%85%EA%B8%B0)
 * [사용자별 쿼리 실행 요청 제한](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90%EB%B3%84-%EC%BF%BC%EB%A6%AC-%EC%8B%A4%ED%96%89-%EC%9A%94%EC%B2%AD-%EC%A0%9C%ED%95%9C)
 ---
 ### 📚 스터디
