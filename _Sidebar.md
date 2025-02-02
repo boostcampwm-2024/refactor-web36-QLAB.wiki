@@ -11,7 +11,7 @@
 ---
 ###  💡 핵심경험
 * [유저 분산을 위한 로드밸런싱 도입기]()
-* [사용자별 요청 제한](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90%EB%B3%84-%EC%BF%BC%EB%A6%AC-%EC%8B%A4%ED%96%89-%EC%9A%94%EC%B2%AD-%EC%A0%9C%ED%95%9C)
+* [사용자별 쿼리 실행 요청 제한](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90%EB%B3%84-%EC%BF%BC%EB%A6%AC-%EC%8B%A4%ED%96%89-%EC%9A%94%EC%B2%AD-%EC%A0%9C%ED%95%9C)
 ---
 ### 📚 스터디
 * [K8S](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/K8S)
