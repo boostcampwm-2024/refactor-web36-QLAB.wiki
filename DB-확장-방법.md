@@ -34,7 +34,8 @@ DB 의 개수를 늘려 수평적으로 확장하여 성능을 늘리는 방식.
 
 **마스터-슬레이브 구조**
 
-![image.png](DB%20%E1%84%92%E1%85%AA%E1%86%A8%E1%84%8C%E1%85%A1%E1%86%BC%20a8475e01ad7e4eb2a26095461a78628e/image.png)
+![image](https://github.com/user-attachments/assets/be3aef29-fa4b-4ea9-94cd-cd073b924ba3)
+
 
 - **마스터**
     
