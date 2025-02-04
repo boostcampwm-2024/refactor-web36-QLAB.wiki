@@ -21,7 +21,3 @@
 * [로드밸런싱](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1)
 * [Rate Limiter](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/Rate-Limiter)
 ---
-### 🗓️ 주차별 계획
-* [1주차 계획](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D)
-* [2주차 계획](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D)
-* [3주차 계획](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D)
