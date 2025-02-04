@@ -84,8 +84,7 @@ DB 에 변경사항이 일어나면 마스터에서 변경내용을 **바이너�
     - DB를 기능별로 분리한다.
     - 샤드간 의존성이 낮은 장점이 있지만, 테이블 간 조인 시 복잡성 증가.
     
-    ![download.png](DB%20%E1%84%92%E1%85%AA%E1%86%A8%E1%84%8C%E1%85%A1%E1%86%BC%20a8475e01ad7e4eb2a26095461a78628e/download.png)
-    
+      ![download](https://github.com/user-attachments/assets/078599f6-9283-466b-9d71-8cc168da2a6a)
 
 **샤딩 분산 방식**
 
