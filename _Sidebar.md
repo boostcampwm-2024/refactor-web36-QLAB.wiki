@@ -17,6 +17,6 @@
 ---
 ### 📚 스터디
 * [K8S](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/K8S)
-* [DB 확장 수단] (https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/DB-%ED%99%95%EC%9E%A5-%EB%B0%A9%EB%B2%95)
+* [DB 확장 수단](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/DB-%ED%99%95%EC%9E%A5-%EB%B0%A9%EB%B2%95)
 * [로드밸런싱](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1)
 * [Rate Limiter](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/Rate-Limiter)
