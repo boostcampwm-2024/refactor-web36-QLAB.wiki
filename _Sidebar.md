@@ -16,7 +16,7 @@
 * [인터셉터로 관심사 분리하기](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0%EB%A1%9C-%EA%B4%80%EC%8B%AC%EC%82%AC-%EB%B6%84%EB%A6%AC%ED%95%98%EA%B8%B0)
 * [jest로 도전한 NestJS 인터셉터 통합테스트](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/jest%EB%A1%9C-%EB%8F%84%EC%A0%84%ED%95%9C-NestJS-%EC%9D%B8%ED%84%B0%EC%85%89%ED%84%B0-%ED%86%B5%ED%95%A9%ED%85%8C%EC%8A%A4%ED%8A%B8)
 * [역할에 따른 서버 분리](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EC%97%AD%ED%95%A0%EC%97%90-%EB%94%B0%EB%A5%B8-%EC%84%9C%EB%B2%84-%EB%B6%84%EB%A6%AC)
-* [멀티](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%B3%B5%EC%A0%9C-%EA%B8%B0%EB%B0%98-%EB%A9%80%ED%8B%B0%ED%85%8C%EB%84%8C%EC%8B%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84)
+* [데이터베이스 복제 기반 멀티테넌시 아키텍처 설계](https://github.com/boostcampwm-2024/refactor-web36-QLAB/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%B3%B5%EC%A0%9C-%EA%B8%B0%EB%B0%98-%EB%A9%80%ED%8B%B0%ED%85%8C%EB%84%8C%EC%8B%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84)
 
 ---
 ### 📚 스터디
